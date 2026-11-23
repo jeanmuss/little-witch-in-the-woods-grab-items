@@ -13,7 +13,7 @@ WitchGrab 是适用于 Windows Steam **构建 26607892**（App ID 1594940）的�
 ## 安装或更新
 
 1. 退出游戏。升级前用旧版备份还原游戏文件。安装器要求构建 **26607892** 的原版文件。
-2. 从 Releases 下载并解压 **WitchGrab-v0.1.19-Steam-26607892.zip**。下载 [Mono.Cecil 0.11.4](https://www.nuget.org/packages/Mono.Cecil/0.11.4)，解出其中的 `lib/netstandard2.0/Mono.Cecil.dll`。
+2. 从 Releases 下载并解压 **WitchGrab-v0.1.20-Steam-26607892.zip**。下载 [Mono.Cecil 0.11.4](https://www.nuget.org/packages/Mono.Cecil/0.11.4)，解出其中的 `lib/netstandard2.0/Mono.Cecil.dll`。
 3. 在 PowerShell 7 执行以下命令，替换成实际路径。终端需要有游戏目录的写入权限。
 
 ```powershell

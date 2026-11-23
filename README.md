@@ -13,7 +13,7 @@ WitchGrab is an unofficial in-game assistant for Windows Steam build **26607892*
 ## Install or update
 
 1. Close the game. Restore an older installation using its original backups before updating. The installer expects clean files from build **26607892**.
-2. Extract **WitchGrab-v0.1.19-Steam-26607892.zip** from Releases. Download [Mono.Cecil 0.11.4](https://www.nuget.org/packages/Mono.Cecil/0.11.4) and extract its `lib/netstandard2.0/Mono.Cecil.dll`.
+2. Extract **WitchGrab-v0.1.20-Steam-26607892.zip** from Releases. Download [Mono.Cecil 0.11.4](https://www.nuget.org/packages/Mono.Cecil/0.11.4) and extract its `lib/netstandard2.0/Mono.Cecil.dll`.
 3. Run this in PowerShell 7 with your actual paths. Use a terminal with write access to the game folder.
 
 ```powershell

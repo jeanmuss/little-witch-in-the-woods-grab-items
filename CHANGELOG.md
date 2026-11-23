@@ -1,3 +1,7 @@
+# v0.1.20
+
+- Improve responsiveness of pointer and hover interactions in the F10 panel. Update game input masks when the pointer crosses the panel boundary, and reuse filtered catalog results between UI redraws.
+
 # v0.1.19
 
 - Filter catalog entries with missing descriptions and placeholder or English name fields.

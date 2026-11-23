@@ -1,3 +1,11 @@
+# WitchGrab 1.0.0
+
+First stable release for Windows Steam build 26607892.
+
+- Give the assistant a larger, warm-toned title with language-specific display fonts.
+- Show a loading warning when hovering over global game speed, including while acceleration is unavailable.
+- Add three gameplay screenshots to the bilingual README.
+
 # v0.1.20
 
 - Improve responsiveness of pointer and hover interactions in the F10 panel. Update game input masks when the pointer crosses the panel boundary, and reuse filtered catalog results between UI redraws.

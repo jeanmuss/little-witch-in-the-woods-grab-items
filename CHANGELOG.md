@@ -1,5 +1,10 @@
+# v0.1.19
+
+- Filter catalog entries with missing descriptions and placeholder or English name fields.
+- Add save and Steam achievement progress, easy fishing, broom and running speed controls, and updated item categories.
+- Protect tutorial and scene transitions from global acceleration. Protect selected quest items and manual-brewing task outputs.
+- Verify install and restore against copies of Windows Steam build 26607892.
+
 # v0.1.8
 
-- F10 item catalog with inventory capacity checks, task items, NPC gifts and cat fish preferences.
-- Player movement presets and independent game time toggle.
-- Windows Steam build 26607892 installer with local backups and hash checks.
+- Initial F10 item catalog, inventory capacity checks and game speed toggle.

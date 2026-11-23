@@ -1,19 +1,25 @@
-# Little Witch in the Woods — WitchGrab
+# Little Witch in the Woods Assistant
 
 [简体中文](README.zh-CN.md) · [Latest release](https://github.com/jeanmuss/little-witch-in-the-woods-grab-items/releases/latest)
 
-An unofficial Windows Steam mod for build **26607892** (app 1594940). After loading a save, press **F10** to open or close the item catalog. Left-click adds 1 item and right-click adds 10, subject to available inventory capacity. Browse current task items, NPC favorites and fish preferences. The panel also offers player movement at 1×, 1.5× or 2× and a separate 2× game time toggle.
+WitchGrab is an unofficial in-game assistant for Windows Steam build **26607892** (App ID 1594940). Load a save and press **F10**.
 
-## Install
+- Browse and search items, current task requirements, favorite NPC gifts and fish preferred by cats. Left-click adds one item and right-click adds ten if the full quantity fits. Selected quest and manual-brewing items are view-only. Entries with missing localization placeholders are filtered from the catalog.
+- Set movement speed to **1×, 1.5× or 2×** for walking, running and broom riding.
+- Set game speed to **1×, 2× or 8×** after completing the prologue. Acceleration returns to normal during dialogue, pauses or area transitions.
+- Enable Easy Fishing to skip button mashing after hooking a fish. The game handles the catch normally.
+- View local save progress and read-only Steam account totals for rare creatures, witch stations, candy deliveries and Ritorings.
 
-1. Close the game. Start with the unmodified Steam build above. If replacing an older WitchGrab install, restore its original files first.
-2. Extract **WitchGrab-v0.1.8-Steam-26607892.zip** from Releases. Obtain **Mono.Cecil 0.11.4** from [NuGet](https://www.nuget.org/packages/Mono.Cecil/0.11.4) and extract `lib/netstandard2.0/Mono.Cecil.dll`.
-3. In PowerShell 7, run the command below with your paths. If Steam is under Program Files, run the terminal with permission to write there.
+## Install or update
+
+1. Close the game. Restore an older installation using its original backups before updating. The installer expects clean files from build **26607892**.
+2. Extract **WitchGrab-v0.1.19-Steam-26607892.zip** from Releases. Download [Mono.Cecil 0.11.4](https://www.nuget.org/packages/Mono.Cecil/0.11.4) and extract its `lib/netstandard2.0/Mono.Cecil.dll`.
+3. Run this in PowerShell 7 with your actual paths. Use a terminal with write access to the game folder.
 
 ```powershell
 ./install.ps1 -GameDir 'D:/SteamLibrary/steamapps/common/Little Witch in the Woods' -CecilPath 'D:/Tools/Mono.Cecil.dll'
 ```
 
-The installer checks the original file hashes and prints the backup directory. To uninstall, close the game and run the same script with `-GameDir` and `-RestoreBackup '<backup directory>'`. Steam updates may replace the patched files. Keep a save backup before taking unique or story items.
+The installer verifies the original file hashes, creates backups and prints their location. To uninstall, close the game and run the same script with `-GameDir` and `-RestoreBackup '<backup directory>'`. Steam updates may replace patched files.
 
-GitHub's automatic source archives do not contain the compiled mod.
+Download the named Release ZIP for installation. GitHub's source archives contain the source and patch scripts.

@@ -32,6 +32,9 @@ $stage = Join-Path ([IO.Path]::GetTempPath()) ('witchgrab-' + [guid]::NewGuid())
 $null = New-Item -ItemType Directory -Path $stage
 & (Join-Path $PSScriptRoot 'patch.ps1') -Managed $managed -Output $stage -Package $PSScriptRoot
 & (Join-Path $PSScriptRoot 'patch-movement.ps1') -Managed $managed -Output $stage -Package $PSScriptRoot
+& (Join-Path $PSScriptRoot 'patch-broom.ps1') -Managed $managed -Output $stage -Package $PSScriptRoot
+& (Join-Path $PSScriptRoot 'patch-fishing.ps1') -Managed $managed -Output $stage -Package $PSScriptRoot
+& (Join-Path $PSScriptRoot 'patch-manual-movement.ps1') -Managed $managed -Output $stage -Package $PSScriptRoot
 $backup = Join-Path $GameDir ('WitchGrab-backup-' + [guid]::NewGuid())
 $null = New-Item -ItemType Directory -Path $backup
 foreach ($name in $gameFiles) {

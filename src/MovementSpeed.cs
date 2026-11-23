@@ -17,13 +17,19 @@ namespace WitchGrab
             PlayerPrefs.Save();
         }
 
-        public static float Scale(float speed, MonoBehaviour mover, bool scriptedDirection)
+        public static float ScaleBroom(float speed, Rigidbody2D rider) => ScalePlayerSpeed(speed, rider);
+
+        public static float ScaleManualInput(float speed, Rigidbody2D player) => ScalePlayerSpeed(speed, player);
+
+        public static float Scale(float speed, MonoBehaviour mover, bool scriptedDirection) =>
+            scriptedDirection ? speed : ScalePlayerSpeed(speed, mover);
+
+        private static float ScalePlayerSpeed(float speed, Component actor)
         {
-            if (Selection == 0 || scriptedDirection || !mover) return speed;
-            for (Transform owner = mover.transform; owner != null; owner = owner.parent)
+            if (!actor || Selection == 0) return speed;
+            for (Transform owner = actor.transform; owner != null; owner = owner.parent)
                 if (owner.CompareTag("Player")) return speed * Multipliers[Selection];
             return speed;
         }
     }
 }
-
